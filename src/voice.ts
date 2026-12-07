@@ -136,7 +136,7 @@ export class VoiceCallKeeper {
         guildId: this.guildId,
         adapterCreator: guild.voiceAdapterCreator,
         selfDeaf: true,
-        selfMute: true,
+        selfMute: false,
       });
 
       this.connection = connection;
